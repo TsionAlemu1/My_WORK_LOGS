@@ -132,3 +132,18 @@ Today I focused on breaking down the feature into smaller components and asking 
 I will continue working on this feature tomorrow and proceed with further implementation and integration.
 
 ![UI Improvement Screenshot](image.png)
+
+**April 2, 2026 – Work Log**
+
+Today, I did not go to the office because I had a quiz, but I worked remotely from my dorm.
+
+I focused on enhancing the Position Search, Filter, and Sort functionality, along with improving the UI.
+
+- Implemented a search bar with a combo box on the left side to allow searching by different fields.
+- Added a filter section on the right side of the page for better usability.
+- Worked on the Tech Stack feature, enabling selection from predefined options with the ability to add and remove multiple items (chip-based UI).
+- Improved the positions list view to support sorting based on user preferences.
+
+Below is the updated UI:
+
+![Position UI Update](image-1.png)
