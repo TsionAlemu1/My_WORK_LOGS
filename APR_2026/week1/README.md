@@ -147,3 +147,75 @@ I focused on enhancing the Position Search, Filter, and Sort functionality, alon
 Below is the updated UI:
 
 ![Position UI Update](image-1.png)
+
+# 📅 Work Log – April 4, 2026
+
+## 🧠 Overview
+
+Yesterday, we discussed the system architecture for the ERP system we are developing. Initially, we considered adopting a **microservices architecture** for the entire system.
+
+---
+
+## 🔍 Research & Learning
+
+Today, I explored how microservices architecture works.
+
+Based on my understanding:
+
+- Implementing full microservices would be **challenging for interns**
+- Local development setup is **complex**
+- Requires deeper knowledge of **distributed systems**
+
+---
+
+## 💡 Proposed Approach (Hybrid Architecture)
+
+Instead of converting the entire ERP system, I am considering a **hybrid approach**:
+
+- 🏢 **ERP System** → Monolithic Architecture
+- 📦 **ATS Subsystem** → Microservices Architecture
+
+### ✅ Why this approach?
+
+- Easier to manage and develop
+- Allows gradual learning of microservices
+- Reduces system complexity
+- More practical for our current skill level
+
+---
+
+## ⚠️ Challenges Identified
+
+- Microservices are harder to manage locally
+- Requires handling:
+  - Service communication
+  - Multiple services setup
+  - Debugging across services
+
+---
+
+## 📚 Learning Resources
+
+I studied the following materials to improve my understanding:
+
+- 🎥 [Microservices Introduction](https://youtu.be/7IFJb-uLEaI)
+- 🎥 [Microservices Explanation](https://youtu.be/rv4LlmLmVWk)
+- 🎥 [System Design Concepts](https://youtu.be/s9Qh9fWeOAk)
+- 📄 [Microservices Architecture Patterns](https://microservices.io/patterns/microservices.html)
+
+---
+
+## 🛠️ Practical Work
+
+After reviewing the materials:
+
+- I returned to the codebase
+- Continued analyzing and understanding the system in more detail
+
+---
+
+## 🚀 Next Steps
+
+- Deepen understanding of ATS module
+- Identify possible services for microservice extraction
+- Continue learning system design concepts
